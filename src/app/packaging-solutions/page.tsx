@@ -85,6 +85,43 @@ export default function PackagingSolutionsPage() {
           </div>
         </div>
       </section>
+      <section className="packaging-concepts-section section-pad">
+        <div className="page-container">
+          <div className="packaging-concepts-heading">
+            <SectionHeading
+              eyebrow="Packaging directions"
+              title={<>A few ways to think<br /><em>about your pack.</em></>}
+            >
+              <p>Use these visual directions to start a conversation about how your product should be presented, grouped or branded.</p>
+            </SectionHeading>
+            <span className="packaging-concepts-note">VISUAL CONCEPTS / NOT PRODUCT SAMPLES</span>
+          </div>
+          <div className="packaging-concept-grid">
+            <Reveal className="packaging-concept-card">
+              <div className="concept-art concept-art-retail" aria-hidden="true">
+                <div className="concept-pack concept-pack-retail"><span>TINKAAZ</span><i/><b>PRODUCT<br/>PRESENTATION</b><small>CONCEPT ONLY</small></div>
+                <div className="concept-shadow"/>
+              </div>
+              <div className="concept-card-copy"><span>01 / PRESENTATION</span><h3>Retail-ready direction</h3><p>Explore how a pack could communicate product identity and key information at a glance.</p></div>
+            </Reveal>
+            <Reveal className="packaging-concept-card" delay={0.08}>
+              <div className="concept-art concept-art-bulk" aria-hidden="true">
+                <div className="concept-carton"><span>BUSINESS SUPPLY</span><i/><b>PACK FORMAT</b><small>CONCEPT ONLY</small></div>
+                <div className="concept-shadow"/>
+              </div>
+              <div className="concept-card-copy"><span>02 / DISTRIBUTION</span><h3>Bulk supply direction</h3><p>Discuss grouping, identification and the information needed for your business channel.</p></div>
+            </Reveal>
+            <Reveal className="packaging-concept-card" delay={0.16}>
+              <div className="concept-art concept-art-private" aria-hidden="true">
+                <div className="concept-pack concept-pack-private"><span>YOUR BRAND</span><i/><b>PRIVATE LABEL</b><small>CONCEPT ONLY</small></div>
+                <div className="concept-shadow"/>
+              </div>
+              <div className="concept-card-copy"><span>03 / BRANDING</span><h3>Private-label direction</h3><p>Bring your artwork or brand idea to discuss a distinctive product presentation.</p></div>
+            </Reveal>
+          </div>
+          <p className="packaging-concepts-disclaimer">These are illustrative design concepts, not photographs or confirmation of available packaging formats, materials, print methods or production capabilities. Final feasibility and specifications must be confirmed with TINKAAZ.</p>
+        </div>
+      </section>
       <section className="packaging-image-break">
         <div className="packaging-break-image">
           <Image
