@@ -23,6 +23,7 @@ export const routes = [
   { href: "/bulk-supply", label: "Bulk & B2B" },
   { href: "/bulk-enquiry", label: "Build an Enquiry" },
   { href: "/contact", label: "Contact" },
+  { href: "/buyer-faq", label: "Buyer FAQs" },
 ] as const;
 
 export function whatsappHref(message: string) {
