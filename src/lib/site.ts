@@ -21,6 +21,7 @@ export const routes = [
   { href: "/products", label: "Products" },
   { href: "/packaging-solutions", label: "Packaging" },
   { href: "/bulk-supply", label: "Bulk & B2B" },
+  { href: "/bulk-enquiry", label: "Build an Enquiry" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
