@@ -1,0 +1,172 @@
+/* Mobile usability and touch-target refinements */
+html {
+  scroll-padding-top: 84px;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+@media (max-width: 800px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .header-inner {
+    min-height: 72px;
+  }
+
+  .menu-toggle {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+  }
+
+  .mobile-nav {
+    max-height: calc(100svh - 72px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 8px 21px calc(23px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-nav-link {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    padding-block: 12px;
+  }
+
+  .mobile-nav-cta {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  .button,
+  .form-submit-row .button {
+    min-height: 48px;
+  }
+
+  .hero-actions {
+    gap: 18px 24px;
+  }
+
+  .contact-method {
+    min-height: 68px;
+  }
+
+  .faq-item summary {
+    min-height: 68px;
+    padding-block: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-container,
+  .header-inner {
+    width: calc(100% - 36px);
+  }
+
+  .section-pad {
+    padding-block: 64px;
+  }
+
+  .hero-copy > p,
+  .page-hero-copy > p,
+  .faq-hero-inner > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea,
+  .builder-fields input,
+  .builder-fields select,
+  .builder-fields textarea {
+    min-height: 48px;
+    font-size: 16px;
+  }
+
+  .form-field textarea,
+  .builder-fields textarea {
+    min-height: 120px;
+  }
+
+  .form-submit-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .form-submit-row .button {
+    width: 100%;
+  }
+
+  .form-privacy {
+    max-width: none;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    width: 52px;
+    min-height: 52px;
+  }
+
+  .site-footer {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 380px) {
+  .page-container,
+  .header-inner {
+    width: calc(100% - 30px);
+  }
+
+  .hero-copy h1,
+  .faq-hero-inner h1 {
+    font-size: clamp(40px, 12vw, 46px);
+  }
+
+  .menu-toggle {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+  }
+
+  .contact-form-panel,
+  .builder-form-panel,
+  .builder-summary {
+    padding-inline: 17px;
+  }
+}
+
+@media (hover: none) {
+  .button:hover,
+  .b2b-card:hover,
+  .whatsapp-float:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
