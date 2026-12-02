@@ -3,6 +3,7 @@ import { Manrope } from "next/font/google";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/lib/site";
 import "./globals.css";
+import "./mobile-polish.css";
 
 const manrope = Manrope({
   subsets: ["latin"],
