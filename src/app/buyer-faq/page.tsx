@@ -132,7 +132,7 @@ export default function BuyerFaqPage() {
               <section className="faq-group" id={`faq-group-${index + 1}`} key={group.title}>
                 <Reveal>
                   <span className="eyebrow">0{index + 1} / {group.items.length} questions</span>
-                  <SectionHeading title={<>{group.title}</>}>
+                  <SectionHeading eyebrow="Buyer questions" title={<>{group.title}</>}>
                     <p>{group.intro}</p>
                   </SectionHeading>
                 </Reveal>
