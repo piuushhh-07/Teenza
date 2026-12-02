@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CircleHelp } from "lucide-react";
+import { ArrowUpRight, Boxes, MapPin, Package, Scale } from "lucide-react";
 import { ContactCta } from "@/components/contact-cta";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
@@ -55,26 +55,47 @@ export default function ProductsPage() {
           </Reveal>
         </div>
       </section>
-      <section className="product-variations-section section-pad">
-        <div className="page-container variations-layout">
-          <SectionHeading
-            eyebrow="Details, confirmed in conversation"
-            title={<>Your requirements.<br /><em>Our starting point.</em></>}
-          >
-            <p>
-              Specific scrubber weights, product specifications, packing and
-              availability have not been published. Please confirm these
-              directly before placing an order.
-            </p>
-          </SectionHeading>
-          <Reveal className="variation-note">
-            <CircleHelp size={22} strokeWidth={1.5} aria-hidden="true" />
-            <h3>Looking for a particular variation?</h3>
-            <p>Share the target weight, pack quantity or other specification in your enquiry. Our team can confirm what is currently available.</p>
-            <Link className="text-link" href="/contact?interest=product">
-              Enquire about variations <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-          </Reveal>
+      <section className="product-brief-section section-pad">
+        <div className="page-container">
+          <div className="product-brief-heading">
+            <SectionHeading
+              eyebrow="A clearer product enquiry"
+              title={<>The details that help us<br /><em>understand your requirement.</em></>}
+            >
+              <p>Every business order is different. Share as much of this brief as you know; our team can help clarify the remaining details.</p>
+            </SectionHeading>
+            <span className="product-brief-index">BUYER GUIDE / 01</span>
+          </div>
+          <div className="product-brief-grid">
+            <Reveal className="product-brief-item">
+              <span className="product-brief-number">01</span>
+              <span className="product-brief-icon"><Scale size={20} strokeWidth={1.5} aria-hidden="true" /></span>
+              <h3>Target weight</h3>
+              <p>Tell us the scrubber weight or specification you are looking for, if known.</p>
+            </Reveal>
+            <Reveal className="product-brief-item" delay={0.06}>
+              <span className="product-brief-number">02</span>
+              <span className="product-brief-icon"><Package size={20} strokeWidth={1.5} aria-hidden="true" /></span>
+              <h3>Pack format</h3>
+              <p>Share your preferred pack quantity, presentation or custom packaging needs.</p>
+            </Reveal>
+            <Reveal className="product-brief-item" delay={0.12}>
+              <span className="product-brief-number">03</span>
+              <span className="product-brief-icon"><Boxes size={20} strokeWidth={1.5} aria-hidden="true" /></span>
+              <h3>Order quantity</h3>
+              <p>An estimated requirement helps start the conversation about bulk supply.</p>
+            </Reveal>
+            <Reveal className="product-brief-item" delay={0.18}>
+              <span className="product-brief-number">04</span>
+              <span className="product-brief-icon"><MapPin size={20} strokeWidth={1.5} aria-hidden="true" /></span>
+              <h3>Delivery destination</h3>
+              <p>Include your city or destination so the team can discuss the next steps.</p>
+            </Reveal>
+          </div>
+          <div className="product-brief-footer">
+            <p>Product weights, pack specifications, MOQ, pricing and availability are confirmed directly by TINKAAZ.</p>
+            <Link className="button button-dark" href="/contact?interest=product">Discuss your requirement <ArrowUpRight size={16} aria-hidden="true" /></Link>
+          </div>
         </div>
       </section>
       <section className="product-use-section">
