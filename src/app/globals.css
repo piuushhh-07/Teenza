@@ -3173,3 +3173,230 @@ textarea:focus-visible {
     padding: 19px;
   }
 }
+
+
+/* Buyer FAQ and trust centre */
+.faq-hero {
+  padding: clamp(86px, 11vw, 150px) 0 clamp(72px, 9vw, 112px);
+  background: #e9e9e3;
+}
+.faq-hero-inner h1 {
+  margin: 24px 0 20px;
+  font-size: clamp(48px, 7vw, 88px);
+  font-weight: 500;
+  letter-spacing: -.078em;
+  line-height: .98;
+}
+.faq-hero-inner h1 em {
+  color: #656a63;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+.faq-hero-inner > p {
+  max-width: 590px;
+  margin: 0;
+  color: #686d66;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.faq-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 31px;
+}
+.faq-hero-actions > span {
+  color: #777b76;
+  font-size: 9px;
+  letter-spacing: .08em;
+}
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(210px, .62fr) minmax(0, 1.7fr);
+  align-items: start;
+  gap: clamp(42px, 8vw, 112px);
+}
+.faq-aside {
+  position: sticky;
+  top: 118px;
+}
+.faq-aside > p {
+  max-width: 250px;
+  color: #70756e;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.faq-aside nav {
+  display: grid;
+  margin-top: 27px;
+  border-top: 1px solid #d3d5ce;
+}
+.faq-aside nav a {
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+  padding: 15px 0;
+  border-bottom: 1px solid #d3d5ce;
+  color: #3e443e;
+  font-size: 10px;
+  font-weight: 600;
+  transition: color 160ms ease;
+}
+.faq-aside nav a:hover {
+  color: var(--accent);
+}
+.faq-aside nav a span {
+  color: #999e96;
+  font-size: 8px;
+}
+.faq-direct-card {
+  display: grid;
+  justify-items: start;
+  gap: 11px;
+  margin-top: 35px;
+  padding: 23px;
+  background: #202522;
+  color: #fff;
+}
+.faq-direct-card > svg {
+  color: #d18a6e;
+}
+.faq-direct-card strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.faq-direct-card p {
+  margin: 0;
+  color: #c1c6bd;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.faq-direct-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}
+.faq-groups {
+  min-width: 0;
+}
+.faq-group + .faq-group {
+  margin-top: 76px;
+  padding-top: 68px;
+  border-top: 1px solid #d5d7d0;
+}
+.faq-group .section-heading {
+  margin-top: 16px;
+}
+.faq-group .section-heading h2 {
+  margin-top: 12px;
+  font-size: clamp(30px, 3.5vw, 43px);
+}
+.faq-group .section-heading > p,
+.faq-group .section-heading-copy {
+  color: #70756e;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.faq-list {
+  margin-top: 28px;
+  border-top: 1px solid #d5d7d0;
+}
+.faq-item {
+  border-bottom: 1px solid #d5d7d0;
+}
+.faq-item summary {
+  position: relative;
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 2px;
+  color: #292f2a;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.6;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary > span {
+  position: relative;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #c7cac2;
+  border-radius: 50%;
+}
+.faq-item summary > span::before,
+.faq-item summary > span::after {
+  position: absolute;
+  top: 10px;
+  left: 6px;
+  width: 8px;
+  height: 1px;
+  background: #565d55;
+  content: "";
+  transition: transform 160ms ease;
+}
+.faq-item summary > span::after {
+  transform: rotate(90deg);
+}
+.faq-item[open] summary > span::after {
+  transform: rotate(0);
+}
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.faq-item > p {
+  max-width: 700px;
+  margin: -2px 36px 23px 2px;
+  color: #6d726b;
+  font-size: 11px;
+  line-height: 1.9;
+}
+@media (max-width: 760px) {
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .faq-aside {
+    position: static;
+  }
+  .faq-aside nav {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+  }
+  .faq-direct-card {
+    max-width: 420px;
+  }
+  .faq-group + .faq-group {
+    margin-top: 55px;
+    padding-top: 48px;
+  }
+}
+@media (max-width: 520px) {
+  .faq-hero-inner h1 {
+    font-size: 48px;
+  }
+  .faq-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .faq-aside nav {
+    grid-template-columns: 1fr;
+  }
+  .faq-item summary {
+    min-height: 64px;
+    font-size: 11px;
+  }
+}
