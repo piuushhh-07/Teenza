@@ -8,7 +8,6 @@ const initial = { buyer: "", business: "", product: "Stainless steel scrubbers",
 
 export function BulkEnquiryBuilder() {
   const [values, setValues] = useState(initial);
-  const [copied, setCopied] = useState(false);
   const update = (key: keyof typeof initial, value: string) => setValues((current) => ({ ...current, [key]: value }));
   const message = useMemo(() => [
     "Hello TINKAAZ, I would like to discuss a bulk business enquiry.",
