@@ -188,10 +188,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="buyer-tool-section section-pad">
+        <div className="page-container buyer-tool-layout">
+          <div><span className="eyebrow">05 — For business buyers</span><h2>Bring your requirements.<br/><em>We’ll help shape the brief.</em></h2><p>Tell us what you need, the quantity you have in mind and how you want it packed. Prepare a clear enquiry before speaking with our team.</p><Link className="button button-dark" href="/bulk-enquiry">Build a bulk enquiry <ArrowUpRight size={16} aria-hidden="true"/></Link></div>
+          <div className="buyer-tool-aside"><span className="buyer-tool-number">01 / 03</span><div><strong>Choose your requirement</strong><span>Product supply, packaging or both.</span></div><div><strong>Add quantity and destination</strong><span>Share an estimate or leave details open.</span></div><div><strong>Continue on WhatsApp</strong><span>Review your enquiry before sending.</span></div></div>
+        </div>
+      </section>
+
       <section className="home-quote section-pad">
         <div className="page-container quote-layout">
           <Reveal>
-            <span className="eyebrow">05 — Start a conversation</span>
+            <span className="eyebrow">06 — Start a conversation</span>
             <h2>Tell us what your business needs.</h2>
             <p>From a product enquiry to a packaging brief, we’re ready to listen.</p>
           </Reveal>
